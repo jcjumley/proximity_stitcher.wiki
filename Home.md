@@ -12,6 +12,6 @@ Algorithm:
 9. Ca=  1/N ∑(fk − μ)(fk − μ)T 
 10. Calculate ArgminMb ( L)
 11. L =√ ∑log²(𝜆(Ca,Cb)
-12. Mb[k+1}= Mb[k] + n∇Mb(L)
+12. Mb[k+1]= Mb[k] + n∇Mb(L)
 13. Ma[0]  = f(GPSw,GPSb) and M[0]= f(GPSa,GPSb)  
 
